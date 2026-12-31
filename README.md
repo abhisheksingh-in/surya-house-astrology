@@ -8,7 +8,7 @@ An illustrated ten-page Vedic astrology website for Astrology Consultation. HTML
 
 Open public/index.html to browse offline. For forms, open PowerShell in the extracted folder and run `php -S 127.0.0.1:8000 -t public`. Visit http://127.0.0.1:8000/ and stop with Ctrl+C. Use the private setup below to enable submissions. Use fictional data locally.
 
-## HostMaza or another PHP host
+## PHP host
 
 Use a new subdomain and separate directory to preserve the existing site. For example, create surya under your hosting home **outside public_html** and point the new subdomain document root at its public subfolder. Only public should be web accessible. If the host fixes the document root, adjust $base in public/request.php to a separate private absolute directory containing both config files and requests. Enable HTTPS and PHP sessions.
 
