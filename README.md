@@ -1,6 +1,6 @@
 # Surya House
 
-An illustrated ten-page Vedic astrology website for Abhishek Singh. HTML, CSS, vanilla JavaScript and PHP 8.1+. No database or build step.
+An illustrated ten-page Vedic astrology website for Astrology Consultation. HTML, CSS, vanilla JavaScript and PHP 8.1+. No database or build step.
 
 ![Golden sun above a mountain lake](public/assets/sun.png)
 
