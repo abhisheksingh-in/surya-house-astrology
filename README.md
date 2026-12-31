@@ -1,4 +1,4 @@
-# Surya House
+# Surya House Astrology
 
 An illustrated ten-page Vedic astrology website for Astrology Consultation. HTML, CSS, vanilla JavaScript and PHP 8.1+. No database or build step.
 
