@@ -8,24 +8,6 @@ An illustrated ten-page Vedic astrology website for Astrology Consultation. HTML
 
 Open public/index.html to browse offline. For forms, open PowerShell in the extracted folder and run `php -S 127.0.0.1:8000 -t public`. Visit http://127.0.0.1:8000/ and stop with Ctrl+C. Use the private setup below to enable submissions. Use fictional data locally.
 
-## New GitHub repository
-
-Suggested name **surya-house-astrology**. Suggested description “Illustrated Vedic astrology guide, Amazon bookshelf, personal reading requests and manual Paytm payment verification.”
-
-1. Go to https://github.com/new and create an empty repository. Choose your preferred visibility and skip automatic files.
-2. Extract the ZIP. From the extracted folder containing this README run the following in PowerShell after replacing YOUR-USERNAME. Use the clean distribution before adding private files.
-
-```powershell
-git init -b main
-git add README.md .gitignore config.example.php public
-git status
-git commit -m "Launch Surya House website"
-git remote add origin https://github.com/YOUR-USERNAME/surya-house-astrology.git
-git push -u origin main
-```
-
-Alternatively use GitHub's Upload files option with the unmodified extracted contents, including the public folder and .gitignore. Never use browser upload on a configured server copy. GitHub Pages cannot execute the PHP endpoint.
-
 ## HostMaza or another PHP host
 
 Use a new subdomain and separate directory to preserve the existing site. For example, create surya under your hosting home **outside public_html** and point the new subdomain document root at its public subfolder. Only public should be web accessible. If the host fixes the document root, adjust $base in public/request.php to a separate private absolute directory containing both config files and requests. Enable HTTPS and PHP sessions.
